@@ -1,7 +1,7 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClassBot — твій клас завжди поруч</title><meta name="description" content="Розклад, домашка, рюкзак і гра Brain Ring для твого класу. Відкривай ClassBot у Telegram та браузері."><link rel="icon" href="cb.png"><link rel="stylesheet" href="site.css?v=3"></head>
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClassBot — твій клас завжди поруч</title><meta name="description" content="Розклад, домашка, рюкзак і гра Brain Ring для твого класу. Відкривай ClassBot у Telegram та браузері."><link rel="icon" href="cb.png"><link rel="stylesheet" href="site.css?v=3"><style>@media(min-width:801px) and (max-width:1100px){header nav{gap:11px;font-size:14px}header .logo{font-size:21px}header .small{padding:10px}}</style></head>
 <body id="top">
 <header><div class="wrap"><a class="logo" href="#top"><img src="cb.png" alt="">ClassBot</a>
-<nav id="nav"><a href="#features">Можливості</a><a href="#brain">Brain Ring</a><a href="#start">Як почати</a><a href="#faq">FAQ</a></nav><a class="btn small" href="#web">Вебверсія ↗</a><button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<nav id="nav"><a href="#features">Можливості</a><a href="#brain">Brain Ring</a><a href="#start">Як почати</a><a href="#privacy">Безпека</a><a href="#faq">FAQ</a></nav><a class="btn small" href="#web">Вебверсія ↗</a><button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false">☰</button></div></header>
 <main><section class="hero wrap"><div class="copy">
 <div class="badge"><i></i> У Telegram та браузері</div>
 <h1>Твій клас.<br><span>Завжди</span><br>поруч<span class="dot">.</span></h1>
@@ -33,7 +33,25 @@
 <article><h3>1. Відкрий бота</h3>Натисни «Розпочати» в <a href="https://t.me/official_classbot">@official_classbot</a>, а потім «Застосунок».</article>
 <article><h3>2. Знайди своїх</h3>Попроси у старости посилання, подай заявку й дочекайся підтвердження. Створюєш клас? Вибери школу, номер і літеру.</article>
 <article><h3>3. Запроси клас</h3>У «Керуванні класом» власник запрошує учнів, призначає редакторів, налаштовує розклад, канікули й шаблони рюкзака.</article></div></section>
-<section id="faq"><div class="wrap pad"><small>06 / Довідник</small><h2>ClassBot FAQ</h2><input id="search" type="search" aria-label="Пошук у довіднику" placeholder="Знайти відповідь, наприклад «дуель»"><div id="results"></div><button id="more" class="btn outline">Усі питання ↓</button></div></section>
-</main><footer class="wrap"><a class="logo" href="#top"><img src="cb.png" alt="">ClassBot</a><a href="install.html">На екран телефона</a><a href="https://t.me/kirilantishin">Зворотний зв’язок ↗</a><a href="https://t.me/official_classbot">Telegram ↗</a></footer>
+<section id="privacy" class="wrap pad" style="max-width:890px;overflow-wrap:anywhere">
+<small>06 / Твої дані</small>
+<h2 style="font-size:clamp(28px,5vw,58px)">Конфіденційність і безпека</h2>
+<p>ClassBot відкривається в Telegram або браузері. Окремий застосунок завантажувати не потрібно. Щоб упізнати тебе й показати твій клас, ClassBot використовує дані Telegram.</p>
+<details open><summary>Які дані зберігає ClassBot і навіщо?</summary>
+<p>За ідентифікатором Telegram ClassBot знаходить твій профіль, клас і роль. Ім’я та нік допомагають упізнати учасників. Якщо фото профілю доступне, бот може показати його в списку учасників або рейтингу.</p>
+<p>ClassBot зберігає твої записи й фото, позначки виконаних завдань, особистий список речей, відповіді та бали Brain Ring. Так ти можеш продовжити роботу з іншого пристрою.</p></details>
+<details><summary>Що бачать інші?</summary>
+<p>Однокласники бачать спільні завдання, прикріплені фото, дописи й коментарі. Твої галочки та власні доповнення до рюкзака бачиш тільки ти. У відкритому голосуванні видно, хто як проголосував. В анонімному інші учасники бачать лише підсумки.</p>
+<p>У рейтингу класу видно імена й бали гравців. У міжкласному рейтингу видно школу, клас, кількість гравців і спільний результат. Якщо підключено групу Telegram, її учасники можуть отримувати вибрані власником повідомлення класу.</p></details>
+<details><summary>Які сервіси обробляють інформацію?</summary>
+<p>Telegram забезпечує вхід і доставку повідомлень. ClassBot працює на Cloudflare, де розміщена база даних. Коли відповідальна особа використовує розпізнавання замін, модель ШІ на Cloudflare обробляє надіслане фото. Перед надсиланням обріж усе зайве.</p></details>
+<details><summary>Як захистити свій вхід?</summary>
+<p>Підтверджуй у боті лише той вхід, який розпочав самостійно. ClassBot не просить пароль або код входу в Telegram. Вебверсія використовує службовий файл cookie, щоб пам’ятати тебе до 30 днів. На спільному комп’ютері натисни «Вийти», перш ніж закрити вкладку.</p></details>
+<details><summary>Як виправити або видалити мої дані?</summary>
+<p>Напиши розробнику в Telegram з акаунта, яким користуєшся в ClassBot. Вкажи, що саме хочеш змінити або видалити. Не надсилай паролів, кодів чи списків учнів. Вихід із вебверсії завершує сеанс і не видаляє дані.</p></details>
+<a class="btn" style="margin-top:24px" href="https://t.me/kirilantishin">Написати розробнику ↗</a>
+</section>
+<section id="faq"><div class="wrap pad"><small>07 / Довідник</small><h2>ClassBot FAQ</h2><input id="search" type="search" aria-label="Пошук у довіднику" placeholder="Знайти відповідь, наприклад «дуель»"><div id="results"></div><button id="more" class="btn outline">Усі питання ↓</button></div></section>
+</main><footer class="wrap"><a class="logo" href="#top"><img src="cb.png" alt="">ClassBot</a><a href="#privacy">Конфіденційність і безпека</a><a href="install.html">На екран телефона</a><a href="https://t.me/kirilantishin">Зворотний зв’язок ↗</a><a href="https://t.me/official_classbot">Telegram ↗</a></footer>
 <dialog><button aria-label="Закрити" id="close">×</button><img alt=""><video playsinline controls preload="none" src="tour.mp4"></video></dialog>
-<script src="faq-data.js"></script><script src="site.js?v=3"></script></body></html>
+<script src="faq-data.js"></script><script>document.querySelectorAll('#privacy details').forEach(d=>window.classbotFaq?.push({q:'Безпека й конфіденційність · '+d.querySelector('summary').textContent,a:Array.from(d.querySelectorAll('p'),p=>p.textContent).join(' ')+' Зв’язок із розробником у Telegram — @kirilantishin.'}))</script><script src="site.js?v=3"></script></body></html>
